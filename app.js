@@ -1,7 +1,7 @@
-// ============ SPOTIFY API CONFIG ============
+// ============ SPOTIFY API CONFIG ==http://127.0.0.1:5500/callback==========
 const SPOTIFY_CONFIG = {
-    clientId: 'YOUR_SPOTIFY_CLIENT_ID', // Get from https://developer.spotify.com
-    redirectUri: 'http://localhost:5500',
+    clientId: '6a1dd5a1787c4f36b17f9d9839eacfa1', // Get from https://developer.spotify.com
+    redirectUri: 'http://127.0.0.1:5500/callback',
     scopes: ['user-read-private', 'user-read-email', 'user-library-read', 'user-library-modify', 'playlist-modify-public', 'playlist-modify-private'],
     getAuthUrl() { return `https://accounts.spotify.com/authorize?response_type=code&client_id=${this.clientId}&redirect_uri=${encodeURIComponent(this.redirectUri)}&scope=${encodeURIComponent(this.scopes.join(' '))}` }
 };
